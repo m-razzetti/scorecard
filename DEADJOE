@@ -1,0 +1,17 @@
+
+*** These modified files were found in JOE when it aborted on Mon Nov 24 16:54:12 2025
+*** JOE was aborted by UNIX signal 15
+
+*** File '(Unnamed)'
+start_scoreboard.sh
+start_scoreboard.sh
+run.py
+run.py
+run.py
+run.py
+
+*** File '* Startup Log *'
+Processing '/etc/joe/joerc'...
+Processing '/etc/joe/ftyperc'...
+Finished processing /etc/joe/ftyperc
+Finished processing /etc/joe/joerc
